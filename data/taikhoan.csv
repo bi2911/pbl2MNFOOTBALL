@@ -1,0 +1,11 @@
+id,username,password,role,maKhachHang,trangThai
+1,admin,admin123,ADMIN,-1,1
+2,staff,staff123,STAFF,-1,1
+3,staff2,staff123,STAFF,-1,1
+4,thinh123,1234,CUSTOMER,1,1
+5,lehoangnam,123456,CUSTOMER,2,1
+6,nguyenvanan,123456,CUSTOMER,3,1
+7,dangquocbao,123456,CUSTOMER,4,1
+8,phamthuhuong,123456,CUSTOMER,5,1
+9,vominhtri,123456,CUSTOMER,6,1
+10,hoangduchuy,123456,CUSTOMER,7,1
