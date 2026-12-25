@@ -3,5 +3,6 @@ export/
 .vscode/
 .cache/
 *.exe
+!/MiniFootball.exe
 *.o
 *.obj
